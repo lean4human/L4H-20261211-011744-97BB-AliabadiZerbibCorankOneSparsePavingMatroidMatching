@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-011744-97BB-AliabadiZerbibCorankOneSparsePavingMatroidMatching",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $(G,+)$ be an abelian group and let $M$ and $N$ be finite loopless matroids with ground sets $E(M), E(N) \\subseteq G$. Suppose that $M$ and $N$ have the same positive rank $n$, that $N$ is sparse paving, and that $0 \\notin E(N)$. Assume\n$$\n|E(M)|=|E(N)|=n+1<p(G).\n$$\n\nMust every ordered basis $(a_1,\\ldots,a_n)$ of $M$ admit an ordered basis $(b_1,\\ldots,b_n)$ of $N$ such that $a_i+b_i\\notin E(M)$ for every $i=1,\\ldots,n$?",
+          "title": "Matching to a sparse paving matroid of corank one (Aliabadi–Zerbib, Question 2.10)",
+          "value": "The question asks whether the small-ground-set bound that permits a group matching also guarantees a matching of matroid bases. The three-element counterexample gives a negative answer when the sparse paving target has a coloop, a case outside the positive result in Theorem 2.15."
+        },
+        "zh": {
+          "statement": "设 $(G,+)$ 为阿贝尔群，$M$ 和 $N$ 为有限无自环拟阵，基集满足 $E(M), E(N) \\subseteq G$。设二者的秩同为正整数 $n$，$N$ 是稀疏铺砌拟阵，且 $0\\notin E(N)$。假设\n$$\n|E(M)|=|E(N)|=n+1<p(G).\n$$\n\n对 $M$ 的每一组有序基 $(a_1,\\ldots,a_n)$，是否都存在 $N$ 的一组有序基 $(b_1,\\ldots,b_n)$，使得对每个 $i=1,\\ldots,n$ 都有 $a_i+b_i\\notin E(M)$？",
+          "title": "余秩为一的稀疏铺砌拟阵能否作为匹配目标（Aliabadi–Zerbib，问题 2.10）",
+          "value": "本题问集合匹配所用的基集大小上界能否保证拟阵的基也可以匹配。三元素反例给出否定答案，其中稀疏铺砌目标含有余环，超出了定理 2.15 的正面结论所覆盖的范围。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Mohsen Aliabadi",
+          "Shira Zerbib"
+        ],
+        "locator": "Section 2, Question 2.10, page 5 of the third arXiv version of Matchings in matroids over abelian groups. See Section 1.2 on page 2 for the conventions and the definition of matching.",
+        "path": "README.md",
+        "prior_credit": "Mohsen Aliabadi and Shira Zerbib posed Question 2.10 as open in this version. The written counterexample in the source audit uses the restriction of the rank-two partition matroid from their Example 4.1 to three elements.",
+        "revision": "ca53652bfa26fe793edaf50d03dea2f44f675ce9",
+        "sha256": "f63606392fc65cef171e43fc7c441642cd304bb572435e4aeef93a0b04709181"
+      },
+      "state": "preparing",
+      "target_digest": "679f517efe66d177acfc29fb4be9c13bcbb313ab0e86f013f972fd5a4b3372fa"
+    }
+  }
 }
